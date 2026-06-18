@@ -1,0 +1,18 @@
+User Query:
+{query}
+
+Planner Output:
+{planner_output}
+
+Extract the most specific location that a weather service can understand.
+
+Priority:
+road > area > city
+
+If a road is too specific, return the nearest well-known locality.
+
+Return ONLY JSON.
+
+{
+    "weather_location": ""
+}

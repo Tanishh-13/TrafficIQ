@@ -1,0 +1,29 @@
+User Query:
+{query}
+
+Planner Output:
+{planner_output}
+
+Today's Date:
+{today}
+
+Extract:
+
+1. Most specific location possible
+2. Event date
+
+Location Rules:
+
+- Use road > area > city priority.
+- If only a locality is mentioned, include city.
+- If only a road is mentioned, include locality and city.
+- Return a location suitable for event search.
+
+Convert relative dates into actual dates.
+
+Return ONLY JSON.
+
+{
+    "location": "",
+    "event_date": ""
+}

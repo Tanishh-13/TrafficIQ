@@ -1,0 +1,20 @@
+User Query:
+{query}
+
+Planner Output:
+{planner_output}
+
+Extract the most specific traffic location.
+
+Rules:
+
+- Use road > area > city priority.
+- If only a locality is mentioned, include city.
+- If only a road is mentioned, include locality and city.
+- Return a location suitable for traffic lookup.
+
+Return ONLY JSON.
+
+{
+    "traffic_location": ""
+}
